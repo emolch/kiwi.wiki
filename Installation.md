@@ -22,3 +22,4 @@ make install
 
 * **[libmseed](http://www.iris.edu/software/libraries/)** -- The simplest approach is to compile libmseed with 'make gcc' and then copy all its header files (*.h) to /usr/local/include and libmseed.a to /usr/local/lib. 
 
+* **[SAC](http://www.iris.edu/manuals/sac/SAC_Home_Main.html)** -- To compile the Kiwi codes, you must make the linker find the sacio library. It can be found in the lib subdirectory of where you installed SAC. For example on Linux, it is named sacio.a, but like this, -lsacio won't work. Simply rename it to libsacio.a and adjust $LIBRARY_PATH to make the linker happy (or edit the Makefile). If you don't want SAC IO, you can remove the relevant lines of code and do ASCII table IO.
