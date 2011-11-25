@@ -57,3 +57,29 @@ git clone git://github.com/emolch/kiwi.git kiwi
 cd python
 sudo python setup.py install
 ```
+
+Depending on what modules you want to be able to use, you may need some or all of the following additional packages:
+
+ * [Pyrocko](http://github.com/emolch/pyrocko/)
+ * [NumPy](http://numpy.scipy.org/)
+ * [SciPy](http://www.scipy.org/)
+ * [rdseed](http://www.iris.edu/manuals/rdseed.htm)
+ * [GMT](http://gmt.soest.hawaii.edu/)
+ * [gmtpy](http://github.com/emolch/gmtpy/)
+ * [python-progressbar](http://pypi.python.org/pypi/progressbar/)
+ * [Cheetah](http://www.cheetahtemplate.org)
+ * [convert](http://www.imagemagick.org)
+
+
+If you want to use the source model viewer:
+
+
+
+ * [http://www.vtk.org/VTK  VTK] with Python bindings
+
+ * [http://trolltech.com/products Qt4]
+
+ * [http://wiki.python.org/moin/PyQt4 PyQt4]
+
+
+
