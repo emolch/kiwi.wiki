@@ -42,3 +42,11 @@ The simplest way of downloading the Kiwi Tools is by using Git:
 cd ~/src/   # or wherever you keep your source packages
 git clone git://github.com/emolch/kiwi.git kiwi
 ```
+## Compiling the Kiwi core codes
+
+1. Download the Kiwi source code from the download page. Unpack, cd into the unpacked directory. 
+2. Copy Makefile.local.example to Makefile.local. This file is included by the main Makefile. 
+3. Edit Makefile.local to your needs. Check compiler settings, HDF5 library paths and install prefix. 
+4. Run make. If all goes well, everything will be built and a few test programs are run. 
+5. Optionally run make check. This will run the test programs again. Each test will report 'OK' if it passes. 
+
