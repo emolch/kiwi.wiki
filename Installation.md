@@ -54,6 +54,7 @@ git clone git://github.com/emolch/kiwi.git kiwi
 ## Installing the Kiwi Python modules
 
 ```sh
+# in the kiwi source directory:
 cd python
 sudo python setup.py install
 ```
