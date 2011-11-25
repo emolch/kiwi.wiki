@@ -10,7 +10,7 @@ Short story: you need a Fortran 95 compiler, HDF5, FFTW and libmseed. If you are
    sudo apt-get install gfortran libhdf5-serial-dev libfftw3-dev
 ```
 
-### Details
+### Details, if you have to install some of the packages manually
 
 * **A Fortran 95 compiler** -- Most testing has been done with gfortran, g95, and ifort. The compiler must support allocatable derived type components, which is a Fortran 2003 feature. (Most Fortran 95 compilers support this however.)
 
