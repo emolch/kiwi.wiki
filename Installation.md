@@ -5,6 +5,7 @@ The Kiwi codes have so far been compiled on Linux and Mac OS X, but it should be
 ## Prerequisites
 
 * **A Fortran 95 compiler** -- Most testing has been done with gfortran, g95, and ifort. The compiler must support allocatable derived type components, which is a Fortran 2003 feature. (Most Fortran 95 compilers support this however.)
+
 * **[HDF5](http://www.hdfgroup.org/HDF5/)** -- The Fortran bindings to HDF5 have to be compiled with the same compiler, as is used to compile the Kiwi tools. Sorry, this is a Fortran95 problem: .mod files are compiler specific. Usually something like the following succeeds, with the more recent versions of HDF5: 
 ```
 FC=g95 ./configure --enable-fortran --prefix=/somewhere/hdf5-g95
@@ -18,6 +19,7 @@ make clean
 make 
 make install
 ```
+
 * **[FFTW3](http://www.fftw.org/)** -- The packages provided through the systems package manager will usually do fine (only Fortran77 is involved), but you have to install the headers as well as the libraries, so, for example on a Debian-based Linux system, you would install the packages fftw3 and fftw3-dev. 
 
 * **[libmseed](http://www.iris.edu/software/libraries/)** -- The simplest approach is to compile libmseed with 'make gcc' and then copy all its header files (*.h) to /usr/local/include and libmseed.a to /usr/local/lib. 
