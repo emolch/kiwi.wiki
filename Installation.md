@@ -73,13 +73,9 @@ Depending on what modules you want to be able to use, you may need some or all o
 
 If you want to use the source model viewer:
 
-
-
- * [http://www.vtk.org/VTK  VTK] with Python bindings
-
- * [http://trolltech.com/products Qt4]
-
- * [http://wiki.python.org/moin/PyQt4 PyQt4]
+ * [VTK](http://www.vtk.org/VTK) with Python bindings
+ * [Qt4](http://trolltech.com/products)
+ * [PyQt4](http://wiki.python.org/moin/PyQt4)
 
 
 
