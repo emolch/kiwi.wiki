@@ -4,7 +4,7 @@ The Kiwi codes have so far been compiled on Linux and Mac OS X, but it should be
 
 ## Prerequisites
 
-Short story: you need a Fortran 95 compiler, HDF5, FFTW and libmseed. If you are lucky, you may find all except for the libmseed through your systems package manager. E.g. on you could install:
+Short story: you need a Fortran 95 compiler, HDF5, FFTW and libmseed. If you are lucky, you may find all except for the libmseed through your systems package manager. E.g. on Ubuntu you could install:
 
 ```sh
    sudo apt-get install gfortran libhdf5-serial-dev libfftw3-dev
