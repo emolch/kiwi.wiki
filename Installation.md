@@ -79,4 +79,20 @@ If you want to use the source model viewer:
  * [PyQt4](http://wiki.python.org/moin/PyQt4)
 
 
+## Troubleshooting and FAQ:
+
+
+
+
+**Error:** After successful installation i try to run codes like kiwi tools or kiwi tools based codes and i get a error similar to:
+
+'module not found'
+
+**Solution:** You are using the master branch of pyrocko, for the kiwi tools to run you need the parengine branch. 
+
+sudo git checkout origin/parengine
+sudo git pull
+sudo python setup.py install
+
+
 
