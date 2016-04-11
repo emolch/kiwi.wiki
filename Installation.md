@@ -90,8 +90,8 @@ If you want to use the source model viewer:
 
 **Solution:** You are using the master branch of pyrocko, for the kiwi tools to run you need the parengine branch. 
 
-sudo git checkout origin/parengine
-sudo git pull
+sudo git checkout origin/parengine             
+sudo git pull                               
 sudo python setup.py install
 
 
