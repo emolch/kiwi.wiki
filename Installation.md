@@ -95,4 +95,17 @@ sudo git pull
 sudo python setup.py install
 
 
+**Error:** Pyrocko is not compiling but i did follow the instructions. The error looks something like: 
+       
+  /usr/local/include/libmseed.h:628:6: error: unknown type name ‘off_t’  
+
+
+**Solution:** 
+
+in the file /usr/local/include/lmplatform.h in line 58 (in the '#if
+defined(__linux__)... section), add a line
+
+  #include <sys/types.h>
+
+
 
