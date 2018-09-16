@@ -16,14 +16,6 @@ Short story: you need a Fortran 95 compiler, HDF5, FFTW and libmseed. If you are
 
 * **[HDF5](http://www.hdfgroup.org/HDF5/)** -- *Version <= 1.8 is required*, use the provided script `get_hdf5_18.sh` to download and compile HDF5. 
 
-# and if you want a second installation using a different compiler:
-
-FC=ifort ./configure --enable-fortran --prefix=/somewhere/hdf5-ifort
-make clean
-make 
-make install
-```
-
 * **[FFTW3](http://www.fftw.org/)** -- The packages provided through the systems package manager will usually do fine (only Fortran77 is involved), but you have to install the headers as well as the libraries, so, for example on a Debian-based Linux system, you would install the packages fftw3 and fftw3-dev. 
 
 * **[libmseed](http://www.iris.edu/software/libraries/)** -- The simplest approach is to compile libmseed with `make gcc` and then copy all its header files (`*.h`) to `/usr/local/include` and `libmseed.a` to `/usr/local/lib`. Check, that the environment variables `$LIBRARY_PATH` and `$C_INCLUDE_PATH` contain `/usr/local/lib` and `/usr/local/include`, respectively.
