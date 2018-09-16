@@ -14,11 +14,7 @@ Short story: you need a Fortran 95 compiler, HDF5, FFTW and libmseed. If you are
 
 * **A Fortran 95 compiler** -- Most testing has been done with gfortran, g95, and ifort. The compiler must support allocatable derived type components, which is a Fortran 2003 feature. (Most Fortran 95 compilers support this however.)
 
-* **[HDF5](http://www.hdfgroup.org/HDF5/)** -- The Fortran bindings to HDF5 have to be compiled with the same compiler, as is used to compile the Kiwi tools. Sorry, this is a Fortran95 problem: .mod files are compiler specific. Usually something like the following succeeds, with the more recent versions of HDF5: 
-```sh
-FC=g95 ./configure --enable-fortran --prefix=/somewhere/hdf5-g95
-make
-make install
+* **[HDF5](http://www.hdfgroup.org/HDF5/)** -- *Version <= 1.8 is required*, use the provided script `get_hdf5_18.sh` to download and compile HDF5. 
 
 # and if you want a second installation using a different compiler:
 
